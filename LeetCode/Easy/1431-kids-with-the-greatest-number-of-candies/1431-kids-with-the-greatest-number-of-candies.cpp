@@ -1,7 +1,6 @@
 class Solution {
 public:
     vector<bool> kidsWithCandies(vector<int>& candies, int extraCandies) {
-        int n = candies.size();
         vector<bool> result;
 
         int maxi = *max_element(candies.begin(), candies.end());
