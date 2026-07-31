@@ -17,7 +17,7 @@ public:
 
         //-------------------------------------------------------------------
 
-        // This has O(n) TIME COMPLEXITY
+        // This has O(n) / O(n+k) TIME COMPLEXITY
         // using Bucket Sorting
 
         if (nums.size() < 2) {
@@ -62,7 +62,7 @@ public:
             }
         }
         
-        
+
         int ans = 0;
         int previousMax = mini;
 
