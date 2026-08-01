@@ -16,6 +16,7 @@ Data Structures and Algorithm || C++ || Leetcode Solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0344-reverse-string](https://github.com/imthehks/leetcode/tree/main/LeetCode/Easy/0344-reverse-string/) | Easy |
+| [1108-defanging-an-ip-address](https://github.com/imthehks/leetcode/tree/main/LeetCode/Easy/1108-defanging-an-ip-address/) | Easy |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
