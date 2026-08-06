@@ -1,7 +1,7 @@
 class Solution {
 public:
     int smallestNumber(int n, int t) {
-        // string s = to_string(n);
+
         while (true) {
             int pro{1};
             int num = n;
