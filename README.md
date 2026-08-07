@@ -17,6 +17,7 @@ Data Structures and Algorithm || C++ || Leetcode Solutions
 | ------- | ------- |
 | [0344-reverse-string](https://github.com/imthehks/leetcode/tree/main/LeetCode/Easy/0344-reverse-string/) | Easy |
 | [1108-defanging-an-ip-address](https://github.com/imthehks/leetcode/tree/main/LeetCode/Easy/1108-defanging-an-ip-address/) | Easy |
+| [1154-day-of-the-year](https://github.com/imthehks/leetcode/tree/main/LeetCode/Easy/1154-day-of-the-year/) | Easy |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -106,6 +107,7 @@ Data Structures and Algorithm || C++ || Leetcode Solutions
 | [0628-maximum-product-of-three-numbers](https://github.com/imthehks/leetcode/tree/main/LeetCode/Easy/0628-maximum-product-of-three-numbers/) | Easy |
 | [0728-self-dividing-numbers](https://github.com/imthehks/leetcode/tree/main/LeetCode/Easy/0728-self-dividing-numbers/) | Easy |
 | [0877-stone-game](https://github.com/imthehks/leetcode/tree/main/LeetCode/Medium/0877-stone-game/) | Medium |
+| [1154-day-of-the-year](https://github.com/imthehks/leetcode/tree/main/LeetCode/Easy/1154-day-of-the-year/) | Easy |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/imthehks/leetcode/tree/main/LeetCode/Easy/1281-subtract-the-product-and-sum-of-digits-of-an-integer/) | Easy |
 | [1518-water-bottles](https://github.com/imthehks/leetcode/tree/main/LeetCode/Easy/1518-water-bottles/) | Easy |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/imthehks/leetcode/tree/main/LeetCode/Easy/1523-count-odd-numbers-in-an-interval-range/) | Easy |
