@@ -29,6 +29,7 @@ Data Structures and Algorithm || C++ || Leetcode Solutions
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/imthehks/leetcode/tree/main/LeetCode/Easy/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0135-candy](https://github.com/imthehks/leetcode/tree/main/LeetCode/Hard/0135-candy/) | Hard |
 | [0136-single-number](https://github.com/imthehks/leetcode/tree/main/LeetCode/Easy/0136-single-number/) | Easy |
+| [0162-find-peak-element](https://github.com/imthehks/leetcode/tree/main/LeetCode/Medium/0162-find-peak-element/) | Medium |
 | [0164-maximum-gap](https://github.com/imthehks/leetcode/tree/main/LeetCode/Medium/0164-maximum-gap/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/imthehks/leetcode/tree/main/LeetCode/Medium/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0169-majority-element](https://github.com/imthehks/leetcode/tree/main/LeetCode/Easy/0169-majority-element/) | Easy |
@@ -61,6 +62,7 @@ Data Structures and Algorithm || C++ || Leetcode Solutions
 | [0004-median-of-two-sorted-arrays](https://github.com/imthehks/leetcode/tree/main/LeetCode/Hard/0004-median-of-two-sorted-arrays/) | Hard |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/imthehks/leetcode/tree/main/LeetCode/Medium/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [0035-search-insert-position](https://github.com/imthehks/leetcode/tree/main/LeetCode/Easy/0035-search-insert-position/) | Easy |
+| [0162-find-peak-element](https://github.com/imthehks/leetcode/tree/main/LeetCode/Medium/0162-find-peak-element/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/imthehks/leetcode/tree/main/LeetCode/Medium/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0704-binary-search](https://github.com/imthehks/leetcode/tree/main/LeetCode/Easy/0704-binary-search/) | Easy |
 ## Divide and Conquer
