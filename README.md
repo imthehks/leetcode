@@ -18,6 +18,7 @@ Data Structures and Algorithm || C++ || Leetcode Solutions
 | [0344-reverse-string](https://github.com/imthehks/leetcode/tree/main/LeetCode/Easy/0344-reverse-string/) | Easy |
 | [1108-defanging-an-ip-address](https://github.com/imthehks/leetcode/tree/main/LeetCode/Easy/1108-defanging-an-ip-address/) | Easy |
 | [1154-day-of-the-year](https://github.com/imthehks/leetcode/tree/main/LeetCode/Easy/1154-day-of-the-year/) | Easy |
+| [3258-count-substrings-that-satisfy-k-constraint-i](https://github.com/imthehks/leetcode/tree/main/LeetCode/Easy/3258-count-substrings-that-satisfy-k-constraint-i/) | Easy |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -192,4 +193,5 @@ Data Structures and Algorithm || C++ || Leetcode Solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/imthehks/leetcode/tree/main/LeetCode/Medium/2958-length-of-longest-subarray-with-at-most-k-frequency/) | Medium |
+| [3258-count-substrings-that-satisfy-k-constraint-i](https://github.com/imthehks/leetcode/tree/main/LeetCode/Easy/3258-count-substrings-that-satisfy-k-constraint-i/) | Easy |
 <!---LeetCode Topics End-->
