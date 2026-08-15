@@ -18,9 +18,8 @@ public:
         else if( x ==0 && hasNonZero == false){
             return 0;
         }
-        else if (x==0 && hasNonZero == true){
+        else /*if (x==0 && hasNonZero == true)*/{
             return nums.size() - 1;
         }
-        return 0;
     }
 };
