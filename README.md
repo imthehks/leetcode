@@ -69,6 +69,7 @@ Data Structures and Algorithm || C++ || Leetcode Solutions
 | [0004-median-of-two-sorted-arrays](https://github.com/imthehks/leetcode/tree/main/LeetCode/Hard/0004-median-of-two-sorted-arrays/) | Hard |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/imthehks/leetcode/tree/main/LeetCode/Medium/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [0035-search-insert-position](https://github.com/imthehks/leetcode/tree/main/LeetCode/Easy/0035-search-insert-position/) | Easy |
+| [0069-sqrtx](https://github.com/imthehks/leetcode/tree/master/0069-sqrtx) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/imthehks/leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/imthehks/leetcode/tree/main/LeetCode/Medium/0162-find-peak-element/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/imthehks/leetcode/tree/main/LeetCode/Medium/0167-two-sum-ii-input-array-is-sorted/) | Medium |
@@ -117,6 +118,7 @@ Data Structures and Algorithm || C++ || Leetcode Solutions
 |  |
 | ------- |
 | [0066-plus-one](https://github.com/imthehks/leetcode/tree/main/LeetCode/Easy/0066-plus-one/) | Easy |
+| [0069-sqrtx](https://github.com/imthehks/leetcode/tree/master/0069-sqrtx) |
 | [0628-maximum-product-of-three-numbers](https://github.com/imthehks/leetcode/tree/main/LeetCode/Easy/0628-maximum-product-of-three-numbers/) | Easy |
 | [0728-self-dividing-numbers](https://github.com/imthehks/leetcode/tree/main/LeetCode/Easy/0728-self-dividing-numbers/) | Easy |
 | [0877-stone-game](https://github.com/imthehks/leetcode/tree/main/LeetCode/Medium/0877-stone-game/) | Medium |
@@ -203,4 +205,8 @@ Data Structures and Algorithm || C++ || Leetcode Solutions
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/imthehks/leetcode/tree/main/LeetCode/Medium/2958-length-of-longest-subarray-with-at-most-k-frequency/) | Medium |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/imthehks/leetcode/tree/main/LeetCode/Easy/3090-maximum-length-substring-with-two-occurrences/) | Easy |
 | [3258-count-substrings-that-satisfy-k-constraint-i](https://github.com/imthehks/leetcode/tree/main/LeetCode/Easy/3258-count-substrings-that-satisfy-k-constraint-i/) | Easy |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/imthehks/leetcode/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
